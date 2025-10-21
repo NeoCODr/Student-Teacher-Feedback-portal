@@ -1,9 +1,7 @@
 import mongoose from "mongoose";
 
 
-const conn = mongoose.createConnection("mongodb+srv://feedbacks:feedbacks@feedbacks.axog5if.mongodb.net/", {
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
+const conn = mongoose.createConnection("mongodb+srv://Feedback:feedback@cluster.c2zhxcs.mongodb.net/", {
 });
 
 
