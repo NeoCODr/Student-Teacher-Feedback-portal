@@ -12,7 +12,8 @@ export async function POST(request) {
         password: data.password
     })
     if (exist) {
-         cookies().set("sloggedIn", "true", { httpOnly: false });
+        const cookiestore = cookies();
+         cookiestore.set("sloggedIn", "true", { httpOnly: false });
        
         // console.log("move to dashboard")
 
