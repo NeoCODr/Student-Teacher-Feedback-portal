@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Dashboardnav from '@/components/dashboardnav';
 
-const page = () => {
+const Page = () => {
   const router = useRouter();
   const [User, setUsername] = useState('');
   const [chats, setchats] = useState([])
@@ -36,7 +36,7 @@ const page = () => {
     }
     fetchandcheck(storedUser)
 
-  }, [])
+  }, [router])
 
 
 
@@ -92,4 +92,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page

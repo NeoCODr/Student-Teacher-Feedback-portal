@@ -4,7 +4,7 @@ import Link from 'next/link'
 import React, { useEffect , useState } from 'react'
 
 
-const dashboardnav = () => {
+const Dashboardnav = () => {
   const [User, setUsername] = useState("")
   
   useEffect(() => {
@@ -39,4 +39,4 @@ const dashboardnav = () => {
   )
 }
 
-export default dashboardnav
+export default Dashboardnav

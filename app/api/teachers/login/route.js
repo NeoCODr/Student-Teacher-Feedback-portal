@@ -19,7 +19,7 @@ export async function POST(request) {
         // console.log("no user found")
 
     }
-    console.log(data)
+    // console.log(data)
     return NextResponse.json(exist)
 }
 

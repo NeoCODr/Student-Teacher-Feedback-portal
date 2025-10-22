@@ -5,7 +5,7 @@ import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 
 
-const page = () => {
+const Page = () => {
   const sleep = (e) => new Promise(resolve => setTimeout(resolve,e));
     
   
@@ -74,4 +74,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page

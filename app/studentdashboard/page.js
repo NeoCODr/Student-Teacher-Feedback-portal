@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Dashboardnav from '@/components/dashboardnav';
 
@@ -11,7 +11,7 @@ const Page = () => {
   const [query, setquery] = useState('')
   const [value, setValue] = useState('')
 
-  const fetchdata = async () => {
+  const fetchdata = useCallback(async () => {
     const a = await fetch("/api/studentdash", {
       method: "POST",
       headers: {
@@ -37,7 +37,7 @@ const Page = () => {
       }
       list.classList.add("cursor-pointer", "type-radio")
     });
-  }
+  }, [value])
  
 
 
@@ -51,7 +51,7 @@ const Page = () => {
     setUsername(storedUser);
     // console.log('Username:', storedUser);
     fetchdata()
-  }, []);
+  }, [fetchdata , router]);
 
 
   const handleClick = async () => {

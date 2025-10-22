@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation'
 
 
 
-const page = () => {
+const Page = () => {
   
   const router = useRouter();
   const [User, setUser] = useState("")
@@ -77,4 +77,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page

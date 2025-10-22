@@ -4,7 +4,7 @@ import Link from 'next/link';
 import React, { useState } from 'react'
 
 
-const page = () => {
+const Page = () => {
     const router = useRouter();
     const [User, setUser] = useState("");
     const [password, setPassword] = useState("");
@@ -71,4 +71,4 @@ const page = () => {
     )
 }
 
-export default page
+export default Page
