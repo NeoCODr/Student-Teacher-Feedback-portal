@@ -1,3 +1,37 @@
+🎓 Student–Teacher Feedback Portal (MVP)
+A simple web-based platform where students can submit queries to teachers, and teachers can view them. This MVP version focuses on core functionality and is built to be clean, easy to understand, and expandable.
+
+
+
+✅ Features (Current MVP)
+✔ User Authentication
+Login and Register page for both students and teachers
+Secure logout functionality
+✔ Students
+Can send multiple queries to any teacher
+✔ Teachers
+Can log in and view all queries sent to them
+
+
+🚀 Tech Stack
+Frontend + Backend - Next.js (App/Pages Router)
+Styling - Tailwind CSS
+Database - MongoDB (Mongoose)
+
+🔮 Future Improvements
+☑ Teachers can resolve/close queries
+☑ Students can view their past queries
+☑ Teachers can reply to queries
+⏳ Add JWT/cookies for authentication & role protection
+⏳ Show dashboard analytics (total queries, resolved, pending)
+
+🤝 Contribution
+This project is currently an MVP. Contributions, forks, and improvements are welcome.
+
+📜 License
+This project is open-source and licensed under the MIT License.
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
